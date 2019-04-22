@@ -2,6 +2,7 @@
 ![](https://i.imgur.com/G7E7HPA.jpg)
 
 Caso de Uso CDU1: Criar Conta
+
 	Ator Principal: Cliente
 	Ator Secundário: Administrador
 	Fluxo Principal:
