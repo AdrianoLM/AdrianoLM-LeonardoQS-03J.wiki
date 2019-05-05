@@ -1,4 +1,4 @@
-https://i.imgur.com/xFwcubj.jpg
+![](https://i.imgur.com/xFwcubj.jpg)
 
 Caso de Uso CDU1: Comprar livro
 	Ator Principal: Cliente
