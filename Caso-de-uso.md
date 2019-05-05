@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/xFwcubj.jpg)
 
 Caso de Uso CDU1: Comprar livro
+
 	Ator Principal: Cliente
 	Fluxo Principal:
 	1. O cliente realiza o login no sistema ebook.
@@ -12,6 +13,7 @@ Caso de Uso CDU1: Comprar livro
 	7. O livro foi inserido na biblioteca do cliente.
 
 Caso de Uso CDU2: Incluir livro
+
 	Ator Principal: Administrador
 	Fluxo Principal:
 	1. O sistema de ebook deseja incluir um novo livro no seu catálogo.
@@ -21,6 +23,7 @@ Caso de Uso CDU2: Incluir livro
 	5. O administrador atualiza oficialmente o catálogo do sistema ebook.
 	
 Caso de Uso CDU3: Excluir livro
+
 	Ator Principal: Administrador
 	Fluxo Principal:
 	1. O sistema de ebook escolhe o livro que será excluído e o informa a editora.
