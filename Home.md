@@ -1,5 +1,6 @@
 Welcome to the AdrianoLM-LeonardoQS SI-03J wiki!
-
+Nome: Adriano Lopes Martins
+Nome: Leonardo Quintiliano dos Santos
 - Objetivo do Projeto
 
 Criar uma aplicação que simule as operações simples de um sistema de compra de livros eletrônicos. 
