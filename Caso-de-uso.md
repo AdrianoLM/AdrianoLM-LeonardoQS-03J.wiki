@@ -1,4 +1,4 @@
-![](https://i.imgur.com/xFwcubj.jpg)
+![](https://i.imgur.com/4d96HKx.jpg)
 
 Caso de Uso CDU1: Comprar livro
 
